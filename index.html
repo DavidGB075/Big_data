@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto BIG Data - Ingeniería Mecatrónica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0 auto;
+            max-width: 800px;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Estudio de la Carrera: Ingeniería Mecatrónica</h1>
+    
+    <hr>
+
+    <h2>1. Objetivo del Análisis</h2>
+    <p>El objetivo de este cuaderno es <strong>realizar un estudio de la carrera de Ingeniería Mecatrónica</strong>, utilizando un conjunto de datos de educación superior (probablemente de Colombia, basado en las columnas y nombres).</p>
+
+    <hr>
+
+    <h2>2. Preparación de Datos</h2>
+    <p>Se utilizaron las librerías <code>numpy</code> y <code>pandas</code> para la manipulación y análisis de datos.</p>
+    
+    <h3>Pasos realizados:</h3>
+    <ul>
+        <li>Se montó Google Drive para acceder al archivo de datos.</li>
+        <li>Se cargó el archivo <code>2018.xlsx</code> en un DataFrame de pandas.</li>
+        <li>Se limpiaron los nombres de las columnas eliminando los saltos de línea (<code>\n</code>) para facilitar el manejo.</li>
+    </ul>
+
+    <h3>Vista previa de los datos:</h3>
+    <p>Se cargó una tabla con 33 columnas que contiene información detallada de programas académicos, incluyendo datos como: Institución, Carácter IES (Universidad, Oficial/Público), Núcleo Básico del Conocimiento (NBC), Municipio de oferta, Sexo y el número de <strong>Matriculados en 2018</strong>.</p>
+
+    <hr>
+
+    <h2>3. Resultados Clave del Análisis</h2>
+    
+    <h3>A. Universidades que ofrecen Ingeniería Mecatrónica</h3>
+    <p>Se filtró el conjunto de datos para buscar programas que contuvieran la frase "Ingeniería Mecatrónica", considerando variaciones en tildes (acentos).</p>
+    
+    <ul>
+        <li><strong>Resultado:</strong> Se encontró que hay <strong>25 diferentes universidades</strong> que ofrecen Ingeniería Mecatrónica en el conjunto de datos analizado.</li>
+    </ul>
+    
+    <h3>B. Ejemplo de Registros Encontrados</h3>
+    <p>La tabla filtrada contiene registros de programas de Ingeniería Mecatrónica, mostrando la distribución de la matrícula por sexo y semestre en diferentes instituciones:</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Institución de Educación Superior (IES)</th>
+                <th>Sexo</th>
+                <th>Año</th>
+                <th>Semestre</th>
+                <th>Matriculados 2018</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>UNIVERSIDAD NACIONAL DE COLOMBIA</td>
+                <td>Hombre</td>
+                <td>2018</td>
+                <td>1</td>
+                <td>467</td>
+            </tr>
+            <tr>
+                <td>UNIVERSIDAD NACIONAL DE COLOMBIA</td>
+                <td>Hombre</td>
+                <td>2018</td>
+                <td>2</td>
+                <td>461</td>
+            </tr>
+            <tr>
+                <td>UNIVERSIDAD NACIONAL DE COLOMBIA</td>
+                <td>Mujer</td>
+                <td>2018</td>
+                <td>1</td>
+                <td>47</td>
+            </tr>
+            <tr>
+                <td>UNIVERSIDAD DE CALDAS</td>
+                <td>Hombre</td>
+                <td>2018</td>
+                <td>1</td>
+                <td>440</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
